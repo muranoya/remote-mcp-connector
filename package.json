@@ -1,0 +1,27 @@
+{
+  "name": "mcp-connector",
+  "version": "0.1.0",
+  "description": "Claude Desktop から リモート (Streamable HTTP) MCP サーバへ Bearer 認証付きで接続するための stdio ブリッジ",
+  "type": "module",
+  "bin": {
+    "mcp-connector": "dist/index.js"
+  },
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "dev": "tsc --watch"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.29.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "typescript": "^5.7.0"
+  }
+}
